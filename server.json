@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "The canon your agents must follow — checked before they speak, recorded after they do.",
+  "description": "The canon your agents must follow — checked before they speak; on the Cofre plan, recorded after.",
   "icons": [
     {
       "mimeType": "image/png",
@@ -21,6 +21,6 @@
     "source": "github",
     "url": "https://github.com/fabiojosefj522-beep/attesta-meta"
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://attesta.tools/"
 }
