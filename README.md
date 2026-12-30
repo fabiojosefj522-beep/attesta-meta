@@ -2,15 +2,15 @@
 
 ![Attesta seal](icon.png)
 
-**The canon your agents must follow — checked before they speak, recorded after they do.**
+**The canon your agents must follow — checked before they speak; on the Cofre plan, recorded after.**
 
-Attesta is the trust record of a company in the assistant era: the one place where what your agents may say is written down, attested by the owner, checked before every utterance, and recorded after it.
+Attesta is the trust record of a company in the assistant era: the one place where what your agents may say is written down, attested by the owner, checked before an agent speaks and, on the Cofre plan, recorded after it.
 
 Three readings of a single record:
 
 - **Canon** — the portable, owner-attested set of rules, limits and approved claims your agents must follow. Written once, readable by every AI assistant, and exportable in an open format (JSON + Markdown) at any time, free. The canon is the door: it is never locked in.
 - **Check** — before an agent speaks, it asks "may I say this?" and gets back allowed, forbidden, or allowed-with-condition, with the exact canon rule cited. The check runs inside the agent's own loop, through MCP.
-- **Trail** — every final utterance is recorded against the version of the canon that governed it, hash-chained and kept for 10 years, so a dispute can be read back rule-by-rule, utterance-by-utterance.
+- **Trail** — on the Cofre plan, each final text the agent records is tied to the version of the canon that governed it, hash-chained and kept for 10 years, so a dispute can be read back rule-by-rule, utterance-by-utterance.
 
 Attested by the owner, not by us: the company owner signs the canon with their own key. Attesta keeps the record; the record states only what was attested, checked and said — never anything else.
 
